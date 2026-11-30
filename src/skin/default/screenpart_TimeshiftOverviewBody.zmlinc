@@ -11,3 +11,6 @@
     children:
       - xmlinc:
           file: "screenpart_TimeshiftOverviewList.ymlinc"
+          position: "0,0"
+          width: "$width"
+          height: "$height"

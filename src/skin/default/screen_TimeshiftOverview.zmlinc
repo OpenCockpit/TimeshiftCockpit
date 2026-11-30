@@ -5,7 +5,8 @@ screen:
     - xmlinc:
         file: "screenpart_Window.ymlinc"
         position: "370,111"
-        size: "$window_medium_width,$window_medium_height"
+        width: "$window_medium_width"
+        height: "$window_medium_height"
         window_inset_x: "$window_medium_body_x"
     - xmlinc:
         file: "screenpart_TimeshiftOverviewBody.ymlinc"
