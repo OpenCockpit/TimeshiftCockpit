@@ -23,6 +23,12 @@ from .Version import ID
 instance = None
 
 
+def releaseTuners():
+    """Stops the timeshifts: a scan needs its tuner, and they record on the tuners (the live service's one as well)."""
+    if instance:
+        instance.releaseTuners()
+
+
 class InfoBar(InfoBarOrg):
 
     def __init__(self, session):
@@ -146,6 +152,13 @@ class InfoBar(InfoBarOrg):
                 self.removeTimeshift(tmp_service_str)
         logger.info("service_str: %s, timeshifts: %s",
                     service_str, self.timeshifts.keys())
+
+    def releaseTuners(self):
+        # the timeshift of a service that is not part of a running timeshift recording job is stopped, and started again
+        # when the next service starts (__serviceStarted)
+        logger.info("timeshifts: %s", self.timeshifts.keys())
+        self.removeTimeshift()
+        self.service_str = ""
 
     def startTSRecording(self, service_ref, event_data):
         logger.info("...")

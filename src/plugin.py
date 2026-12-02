@@ -6,11 +6,12 @@ import os
 from Plugins.Plugin import PluginDescriptor
 from Components.config import config
 import Screens.InfoBar
+from Screens.ServiceScan import ServiceScan
 from .__init__ import _
 from .Debug import logger
 from .Version import VERSION
 from .ConfigInit import populateChannelChoices
-from .InfoBar import InfoBar
+from .InfoBar import InfoBar, releaseTuners
 from .SetupScreen import SetupScreen
 from .FileUtils import deleteFiles
 from .SkinUtils import loadPluginSkin
@@ -32,11 +33,24 @@ def menuHook(menuid, **__):
     return []
 
 
+def hookServiceScan():
+    # A service scan allocates a tuner of its own, the timeshifts (which record on the tuners, the one of the live service
+    # as well) are stopped before it starts: otherwise the scan fails with "allocating raw channel failed".
+    org_init = ServiceScan.__init__
+
+    def init(self, session, scanList):
+        releaseTuners()
+        org_init(self, session, scanList)
+
+    ServiceScan.__init__ = init
+
+
 def autoStart(reason, **__):
     if reason == 0:  # startup
         if config.plugins.timeshiftcockpit.enabled.value:
             logger.info("+++ Version: %s starts...", VERSION)
             Screens.InfoBar.InfoBar = InfoBar
+            hookServiceScan()
     elif reason == 1:  # shutdown
         logger.info("--- shutdown")
         deleteFiles(os.path.join(
