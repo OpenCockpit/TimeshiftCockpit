@@ -1,16 +1,25 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    backgroundColorSelected: "$backgroundColorSelected"
-    foregroundColorSelected: "$foregroundColorSelected"
-    itemCornerRadiusSelected: "$radius_item"
-    position: "0,0"
-    render: "Listbox"
-    size: "$width,$height"
-    source: "list"
-    children:
-      - include:
-          file: "screenpart_TimeshiftOverviewList"
-          position: "0,0"
-          width: "$width"
-          height: "$height"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColorSelected: "$backgroundColorSelected"
+                    foregroundColorSelected: "$foregroundColorSelected"
+                    itemCornerRadiusSelected: "$radius_item"
+                    position: "0,0"
+                    render: "Listbox"
+                    size: "$width,$height"
+                    source: "list"
+                    children:
+                      - include:
+                          file: "screenpart_TimeshiftOverviewList"
+                          position: "0,0"
+                          width: "$width"
+                          height: "$height"
