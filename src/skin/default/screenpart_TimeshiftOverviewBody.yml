@@ -1,0 +1,14 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    backgroundColorSelected: "$backgroundColorSelected"
+    foregroundColorSelected: "$foregroundColorSelected"
+    itemCornerRadiusSelected: "$radius_item"
+    render: "Listbox"
+    size: "$width,$height"
+    source: "list"
+    children:
+      - include:
+          file: "screenpart_TimeshiftOverviewList"
+          position: "0,0"
+          size: "$width,$height"
