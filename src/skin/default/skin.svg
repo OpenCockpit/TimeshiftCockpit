@@ -14,7 +14,7 @@
 &lt;widget&gt; addon=&quot;ScreenButtonsBar&quot; connection=&quot;key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0&quot; pixmaps=&quot;key_red:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_red.png,key_green:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_green.png,key_yellow:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_yellow.png,key_blue:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_blue.png,key_play:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_play.png,key_info:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_info.png,key_help:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_help.png,key_pvr:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_pvr.png,key_menu:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_menu.png,key_text:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_text.png,VKeyIcon:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_text.png,key_previous:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_prev.png,key_next:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_next.png,key_left:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_left.png,key_right:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_right.png,key_0:/usr/lib/enigma2/python/Plugins/Extensions/TimeshiftCockpit/skin/images/buttons/key_0.png&quot; position=&quot;396,901&quot; size=&quot;1128,36&quot; zPosition=&quot;10&quot; actionButtonsPos=&quot;farRight&quot; backgroundColor=&quot;md_surface_container_high&quot; font=&quot;Roboto;26&quot; layoutStyle=&quot;fluid&quot; spacingActionColorGroups=&quot;60&quot; spacingColor=&quot;120&quot; spacingPixmapText=&quot;10&quot;</title></rect>
 <rect data-ref="0:2" data-src="screenpart_WindowHeader.yml:16" x="396" y="114" width="1008" height="60" fill="#2c2c2c" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_WindowHeader.yml:16
 &lt;eLabel&gt; backgroundColor=&quot;md_surface_container_high&quot; position=&quot;396,114&quot; size=&quot;1008,60&quot; zPosition=&quot;19&quot;</title></rect>
-<rect data-ref="0:3" data-src="screenpart_WindowHeader.yml:21" x="396" y="113" width="1008" height="60" fill="#2c2c2c" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_WindowHeader.yml:21
+<rect data-ref="0:3" data-src="screenpart_WindowHeader.yml:20" x="396" y="113" width="1008" height="60" fill="#2c2c2c" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_WindowHeader.yml:20
 &lt;widget&gt; addon=&quot;ScreenHeader&quot; connection=&quot;Image,Title,ScreenPath&quot; position=&quot;396,113&quot; size=&quot;1008,60&quot; backgroundColor=&quot;md_surface_container_high&quot; pathFont=&quot;RobotoMedium;18&quot; pathForegroundColor=&quot;md_primary&quot; titleFont=&quot;RobotoMedium;28&quot; titleForegroundColor=&quot;md_primary&quot; titleSingleFont=&quot;RobotoMedium;42&quot; transparent=&quot;1&quot; zPosition=&quot;20&quot;</title></rect>
 <rect data-ref="0:4" data-src="screenpart_Clock.yml:4" x="1404" y="113" width="120" height="60" fill="#1d1d1d" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_Clock.yml:4
 &lt;widget&gt; backgroundColor=&quot;md_surface_container_low&quot; font=&quot;RobotoMedium;36&quot; foregroundColor=&quot;md_on_surface&quot; halign=&quot;right&quot; position=&quot;1404,113&quot; render=&quot;Label&quot; size=&quot;120,60&quot; source=&quot;global.CurrentTime&quot; transparent=&quot;1&quot; valign=&quot;center&quot; zPosition=&quot;20&quot;</title></rect>
@@ -24,7 +24,7 @@
 <text x="400" y="217"><tspan font-weight="bold">#5:3</tspan> list (Listbox)</text>
 <text x="400" y="915"><tspan font-weight="bold">#4:5</tspan> widget</text>
 <text x="400" y="128"><tspan font-weight="bold">#2:16</tspan> eLabel</text>
-<text x="1312" y="127"><tspan font-weight="bold">#2:21</tspan> widget</text>
+<text x="1312" y="127"><tspan font-weight="bold">#2:20</tspan> widget</text>
 <text x="1408" y="127"><tspan font-weight="bold">#3:4</tspan> global.Cu…</text>
 </g>
 </g>
@@ -37,7 +37,7 @@
 &lt;eLabel&gt; backgroundColor=&quot;md_surface&quot; cornerRadius=&quot;14&quot; position=&quot;370,864&quot; size=&quot;1505,180&quot; zPosition=&quot;-10&quot;</title></rect>
 <rect data-ref="1:2" data-src="screenpart_PlayerPanelBody.yml:57" x="380" y="915" width="1485" height="2" fill="#363636" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:57
 &lt;eLabel&gt; backgroundColor=&quot;md_surface_container_highest&quot; position=&quot;380,915&quot; size=&quot;1485,2&quot; zPosition=&quot;-9&quot;</title></rect>
-<rect data-ref="1:19" data-src="screenpart_PlayerPanelBody.yml:244" x="1630" y="930" width="2" height="100" fill="#363636" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:244
+<rect data-ref="1:19" data-src="screenpart_PlayerPanelBody.yml:238" x="1630" y="930" width="2" height="100" fill="#363636" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:238
 &lt;eLabel&gt; backgroundColor=&quot;md_surface_container_highest&quot; position=&quot;1630,930&quot; size=&quot;2,100&quot; zPosition=&quot;-9&quot;</title></rect>
 <rect data-ref="1:4" data-src="screenpart_PlayerTimes.yml:6" x="400" y="864" width="440" height="51" fill="#121212" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerTimes.yml:6
 &lt;widget&gt; backgroundColor=&quot;md_surface&quot; font=&quot;RobotoMedium;36&quot; foregroundColor=&quot;md_on_surface&quot; halign=&quot;left&quot; noWrap=&quot;1&quot; position=&quot;400,864&quot; render=&quot;Label&quot; size=&quot;440,51&quot; source=&quot;Service&quot; transparent=&quot;1&quot; valign=&quot;center&quot;</title></rect>
@@ -45,21 +45,21 @@
 &lt;widget&gt; backgroundColor=&quot;md_surface&quot; font=&quot;Roboto;40&quot; noWrap=&quot;1&quot; position=&quot;400,933&quot; render=&quot;Label&quot; size=&quot;1170,54&quot; source=&quot;Service&quot; transparent=&quot;1&quot; valign=&quot;center&quot;</title></rect>
 <rect data-ref="1:15" data-src="screenpart_PlayerProgress.yml:4" x="400" y="1010" width="1170" height="4" fill="#232323" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerProgress.yml:4
 &lt;eLabel&gt; backgroundColor=&quot;md_surface_container&quot; position=&quot;400,1010&quot; size=&quot;1170,4&quot; transparent=&quot;0&quot; zPosition=&quot;1&quot;</title></rect>
-<rect data-ref="1:6" data-src="screenpart_PlayerPanelBody.yml:123" x="1700" y="869" width="80" height="40" fill="#b07aa1" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:123
+<rect data-ref="1:6" data-src="screenpart_PlayerPanelBody.yml:121" x="1700" y="869" width="80" height="40" fill="#b07aa1" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:121
 &lt;widget&gt; pixmap=&quot;icons/videoicon/mpeg2.png&quot; position=&quot;1700,869&quot; render=&quot;Pixmap&quot; size=&quot;80,40&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;2&quot; alphatest=&quot;blend&quot;</title></rect>
-<rect data-ref="1:7" data-src="screenpart_PlayerPanelBody.yml:135" x="1700" y="869" width="80" height="40" fill="#ff9da7" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:135
+<rect data-ref="1:7" data-src="screenpart_PlayerPanelBody.yml:133" x="1700" y="869" width="80" height="40" fill="#ff9da7" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:133
 &lt;widget&gt; pixmap=&quot;icons/videoicon/h264.png&quot; position=&quot;1700,869&quot; render=&quot;Pixmap&quot; size=&quot;80,40&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;2&quot; alphatest=&quot;blend&quot;</title></rect>
-<rect data-ref="1:8" data-src="screenpart_PlayerPanelBody.yml:147" x="1700" y="869" width="80" height="40" fill="#9c755f" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:147
+<rect data-ref="1:8" data-src="screenpart_PlayerPanelBody.yml:145" x="1700" y="869" width="80" height="40" fill="#9c755f" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:145
 &lt;widget&gt; pixmap=&quot;icons/videoicon/h265.png&quot; position=&quot;1700,869&quot; render=&quot;Pixmap&quot; size=&quot;80,40&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;2&quot; alphatest=&quot;blend&quot;</title></rect>
-<rect data-ref="1:9" data-src="screenpart_PlayerPanelBody.yml:163" x="1780" y="869" width="80" height="40" fill="#bab0ac" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:163
+<rect data-ref="1:9" data-src="screenpart_PlayerPanelBody.yml:161" x="1780" y="869" width="80" height="40" fill="#bab0ac" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:161
 &lt;widget&gt; pixmap=&quot;icons/videoicon/480.png&quot; position=&quot;1780,869&quot; render=&quot;Pixmap&quot; size=&quot;80,40&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;2&quot; alphatest=&quot;blend&quot;</title></rect>
-<rect data-ref="1:10" data-src="screenpart_PlayerPanelBody.yml:175" x="1780" y="869" width="80" height="40" fill="#4e79a7" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:175
+<rect data-ref="1:10" data-src="screenpart_PlayerPanelBody.yml:173" x="1780" y="869" width="80" height="40" fill="#4e79a7" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:173
 &lt;widget&gt; pixmap=&quot;icons/videoicon/576.png&quot; position=&quot;1780,869&quot; render=&quot;Pixmap&quot; size=&quot;80,40&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;2&quot; alphatest=&quot;blend&quot;</title></rect>
-<rect data-ref="1:11" data-src="screenpart_PlayerPanelBody.yml:187" x="1780" y="869" width="80" height="40" fill="#f28e2b" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:187
+<rect data-ref="1:11" data-src="screenpart_PlayerPanelBody.yml:185" x="1780" y="869" width="80" height="40" fill="#f28e2b" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:185
 &lt;widget&gt; pixmap=&quot;icons/videoicon/720.png&quot; position=&quot;1780,869&quot; render=&quot;Pixmap&quot; size=&quot;80,40&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;2&quot; alphatest=&quot;blend&quot;</title></rect>
-<rect data-ref="1:12" data-src="screenpart_PlayerPanelBody.yml:199" x="1780" y="869" width="80" height="40" fill="#e15759" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:199
+<rect data-ref="1:12" data-src="screenpart_PlayerPanelBody.yml:197" x="1780" y="869" width="80" height="40" fill="#e15759" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:197
 &lt;widget&gt; pixmap=&quot;icons/videoicon/1080.png&quot; position=&quot;1780,869&quot; render=&quot;Pixmap&quot; size=&quot;80,40&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;2&quot; alphatest=&quot;blend&quot;</title></rect>
-<rect data-ref="1:13" data-src="screenpart_PlayerPanelBody.yml:211" x="1780" y="869" width="80" height="40" fill="#76b7b2" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:211
+<rect data-ref="1:13" data-src="screenpart_PlayerPanelBody.yml:209" x="1780" y="869" width="80" height="40" fill="#76b7b2" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:209
 &lt;widget&gt; pixmap=&quot;icons/videoicon/4k.png&quot; position=&quot;1780,869&quot; render=&quot;Pixmap&quot; size=&quot;80,40&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;2&quot; alphatest=&quot;blend&quot;</title></rect>
 <rect data-ref="1:16" data-src="screenpart_PlayerProgress.yml:10" x="400" y="1005" width="1170" height="12" fill="#b07aa1" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerProgress.yml:10
 &lt;widget&gt; alphatest=&quot;blend&quot; cornerRadius=&quot;6&quot; foregroundColor=&quot;FdLcdRed&quot; position=&quot;400,1005&quot; render=&quot;Progress&quot; size=&quot;1170,12&quot; source=&quot;Service&quot; transparent=&quot;1&quot; zPosition=&quot;2&quot;</title></rect>
@@ -69,7 +69,7 @@
 &lt;widget&gt; alphatest=&quot;blend&quot; cornerRadius=&quot;6&quot; foregroundColor=&quot;FdLcdBlue&quot; position=&quot;400,1005&quot; render=&quot;Progress&quot; size=&quot;1170,12&quot; source=&quot;Service&quot; transparent=&quot;1&quot; zPosition=&quot;3&quot;</title></rect>
 <rect data-ref="1:18" data-src="screenpart_PlayerProgress.yml:38" x="400" y="1005" width="1170" height="12" fill="#9c755f" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerProgress.yml:38
 &lt;widget&gt; alphatest=&quot;blend&quot; cornerRadius=&quot;6&quot; foregroundColor=&quot;FdLcdGrey&quot; position=&quot;400,1005&quot; render=&quot;Progress&quot; size=&quot;1170,12&quot; source=&quot;Service&quot; transparent=&quot;1&quot; zPosition=&quot;4&quot;</title></rect>
-<rect data-ref="1:5" data-src="screenpart_PlayerPanelBody.yml:107" x="1605" y="864" width="85" height="50" fill="#edc948" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:107
+<rect data-ref="1:5" data-src="screenpart_PlayerPanelBody.yml:105" x="1605" y="864" width="85" height="50" fill="#edc948" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerPanelBody.yml:105
 &lt;widget&gt; alphatest=&quot;blend&quot; path=&quot;icons/audioicon&quot; position=&quot;1605,864&quot; render=&quot;AudioIcon&quot; scaleFlags=&quot;scaleCenter&quot; size=&quot;85,50&quot; source=&quot;session.CurrentService&quot; zPosition=&quot;10&quot;</title></rect>
 <rect data-ref="1:20" data-src="screenpart_PlayerEndTime.yml:3" x="1632" y="917" width="245" height="127" fill="#121212" fill-opacity="0.45" stroke="#000000" stroke-opacity="0.6" stroke-width="1"><title>screenpart_PlayerEndTime.yml:3
 &lt;widget&gt; backgroundColor=&quot;md_surface&quot; font=&quot;RobotoMedium;60&quot; foregroundColor=&quot;md_on_surface&quot; halign=&quot;center&quot; position=&quot;1632,917&quot; render=&quot;Label&quot; size=&quot;245,127&quot; source=&quot;Service&quot; transparent=&quot;1&quot; valign=&quot;center&quot; zPosition=&quot;20&quot;</title></rect>
@@ -77,23 +77,23 @@
 <text x="42" y="876"><tspan font-weight="bold">#1:29</tspan> eLabel</text>
 <text x="1783" y="906"><tspan font-weight="bold">#1:43</tspan> eLabel</text>
 <text x="380" y="911"><tspan font-weight="bold">#1:57</tspan> eLabel</text>
-<text x="1630" y="926"><tspan font-weight="bold">#1:244</tspan> eLabel</text>
+<text x="1630" y="926"><tspan font-weight="bold">#1:238</tspan> eLabel</text>
 <text x="404" y="878"><tspan font-weight="bold">#3:6</tspan> Service (Label)</text>
 <text x="404" y="947"><tspan font-weight="bold">#4:3</tspan> Service (Label)</text>
 <text x="400" y="1006"><tspan font-weight="bold">#5:4</tspan> eLabel</text>
-<text x="1704" y="883"><tspan font-weight="bold">#1:123</tspan></text>
-<text x="1643" y="865"><tspan font-weight="bold">#1:135</tspan> session.CurrentService (Pixmap)</text>
-<text x="1419" y="883"><tspan font-weight="bold">#1:147</tspan> session.CurrentService (Pixmap)</text>
-<text x="1784" y="883"><tspan font-weight="bold">#1:163</tspan></text>
-<text x="1780" y="921"><tspan font-weight="bold">#1:175</tspan></text>
-<text x="1864" y="883"><tspan font-weight="bold">#1:187</tspan></text>
-<text x="1784" y="883"><tspan font-weight="bold">#1:199</tspan> session.CurrentService (Pixmap)</text>
-<text x="1784" y="883"><tspan font-weight="bold">#1:211</tspan> session.CurrentService (Pixmap)</text>
+<text x="1704" y="883"><tspan font-weight="bold">#1:121</tspan></text>
+<text x="1643" y="865"><tspan font-weight="bold">#1:133</tspan> session.CurrentService (Pixmap)</text>
+<text x="1419" y="883"><tspan font-weight="bold">#1:145</tspan> session.CurrentService (Pixmap)</text>
+<text x="1784" y="883"><tspan font-weight="bold">#1:161</tspan></text>
+<text x="1780" y="921"><tspan font-weight="bold">#1:173</tspan></text>
+<text x="1864" y="883"><tspan font-weight="bold">#1:185</tspan></text>
+<text x="1784" y="883"><tspan font-weight="bold">#1:197</tspan> session.CurrentService (Pixmap)</text>
+<text x="1784" y="883"><tspan font-weight="bold">#1:209</tspan> session.CurrentService (Pixmap)</text>
 <text x="1395" y="1001"><tspan font-weight="bold">#5:10</tspan> Service (Progress)</text>
 <text x="164" y="929"><tspan font-weight="bold">#2:4</tspan> playe…</text>
 <text x="400" y="1029"><tspan font-weight="bold">#5:24</tspan> Service (Progress)</text>
 <text x="1395" y="1029"><tspan font-weight="bold">#5:38</tspan> Service (Progress)</text>
-<text x="1609" y="906"><tspan font-weight="bold">#1:107</tspan> se…</text>
+<text x="1609" y="906"><tspan font-weight="bold">#1:105</tspan> se…</text>
 <text x="1636" y="945"><tspan font-weight="bold">#6:3</tspan> Service (Label)</text>
 </g>
 </g>

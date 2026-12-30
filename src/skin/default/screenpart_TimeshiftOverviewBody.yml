@@ -10,5 +10,3 @@
     children:
       - include:
           file: "screenpart_TimeshiftOverviewList"
-          position: "0,0"
-          size: "$width,$height"
