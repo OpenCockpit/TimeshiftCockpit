@@ -18,6 +18,7 @@ from Tools.LoadPixmap import LoadPixmap
 from enigma import iPlayableService
 from .__init__ import _
 from .Debug import logger
+from .CockpitAdSkip import CockpitAdSkip
 from .CockpitSeek import CockpitSeek
 from .CockpitCueSheet import CockpitCueSheet
 from .MovieInfoEPG import MovieInfoEPG
@@ -39,7 +40,7 @@ class CockpitPlayerSummary(ScreenSummary):
 
 
 class CockpitPlayer(
-        Screen, HelpableScreen, InfoBarBase, InfoBarNotifications, CockpitSeek, InfoBarShowHide, InfoBarAudioSelection, CockpitPVRState, CockpitCueSheet, EventChoiceBox):
+        Screen, HelpableScreen, InfoBarBase, InfoBarNotifications, CockpitSeek, InfoBarShowHide, InfoBarAudioSelection, CockpitPVRState, CockpitAdSkip, CockpitCueSheet, EventChoiceBox):
 
     ENABLE_RESUME_SUPPORT = False
     ALLOW_SUSPEND = False
@@ -84,6 +85,7 @@ class CockpitPlayer(
         CockpitSeek.__init__(self, session, service, event_start,
                              timeshift_start_time, timeshift=True, service_center=None)
         CockpitPVRState.__init__(self)
+        CockpitAdSkip.__init__(self)
 
         # one or more of the InfoBarXXX mixins above resets self.skinName to
         # their own default when they run their own __init__ (same

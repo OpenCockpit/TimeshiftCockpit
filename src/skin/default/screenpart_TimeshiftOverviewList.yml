@@ -1,42 +1,53 @@
+# a row of the list of the timeshifts - data: 0 the picon, 1 the channel, 2 the type (fixed or variable), 3 the number of recordings
 - param: {name: "width"}
 - param: {name: "height"}
 - convert:
     type: "TemplatedMultiContent"
     cell:
-      vars:
-        - "ih = 70"
-        - "hspace = 10"
-        - "thumb_w = ih*2-10"
-        - "thumb_h = ih-10"
-        - "x1 = hspace//2+thumb_w+hspace"
-        - "col3_w = ih*3"
-        - "col2_w = ($width-x1)//4"
-        - "x3 = $width-col3_w-hspace//2"
-        - "x2 = x3-col2_w-hspace"
-        - "col1_w = x2-x1-hspace"
-      itemHeight: ih
-      fonts:
-        - "$md_body_small"
+      itemHeight: 70
+      fonts: ["$md_body_small"]
       fields:
-        - icon:
-            position: "hspace//2,(ih-thumb_h)//2"
-            size: "thumb_w,thumb_h"
-            flags: BT_SCALE|BT_KEEP_ASPECT_RATIO
-            value: 0
-            variant: "AlphaTest"
-            backcolor: null
-        - text:
-            position: "x1,0"
-            size: "col1_w,ih"
-            flags: RT_VALIGN_CENTER
-            value: 1
-        - text:
-            position: "x2,0"
-            size: "col2_w,ih"
-            flags: RT_VALIGN_CENTER
-            value: 2
-        - text:
-            position: "x3,0"
-            size: "col3_w,ih"
-            flags: RT_VALIGN_CENTER|RT_HALIGN_RIGHT
-            value: 3
+        - table:
+            size: "$width,70"
+            padding: "5,5"
+            # the type: a quarter of what the picon leaves
+            columns: [130, 10, "*", 10, "($width-145)//4", 10, 210]
+            rows: ["*"]
+            body:
+              - row:
+                  # the picon, 100 wide like most of them: a wider one (Pluto TV: 2:1) gets smaller, all have the same middle
+                  - cell:
+                      valign: "center"
+                      children:
+                        - icon:
+                            size: "100,60"
+                            halign: "center"
+                            valign: "center"
+                            flags: BT_SCALE|BT_KEEP_ASPECT_RATIO
+                            value: 0
+                            variant: "AlphaTest"
+                  - cell: {}
+                  # the channel
+                  - cell:
+                      children:
+                        - text:
+                            font: "$md_body_small"
+                            valign: "center"
+                            value: 1
+                  - cell: {}
+                  # its type
+                  - cell:
+                      children:
+                        - text:
+                            font: "$md_body_small"
+                            valign: "center"
+                            value: 2
+                  - cell: {}
+                  # its recordings
+                  - cell:
+                      children:
+                        - text:
+                            font: "$md_body_small"
+                            halign: "right"
+                            valign: "center"
+                            value: 3

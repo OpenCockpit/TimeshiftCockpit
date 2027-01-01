@@ -237,6 +237,21 @@ msgstr "Grabación TS"
 msgid "Timeshift recording"
 msgstr "Grabación de timeshift"
 
+msgid "Skip ad break"
+msgstr "Saltar la publicidad"
+
+msgid "No channel logo found in this recording."
+msgstr "No se encontró el logo del canal en esta grabación."
+
+msgid "No ad break found here."
+msgstr "No se encontró publicidad aquí."
+
+msgid "The end of the ad break was not found."
+msgstr "No se encontró el final de la publicidad."
+
+msgid "The ad break can't be skipped in this recording."
+msgstr "No se puede saltar la publicidad en esta grabación."
+
 msgid "Play/Pause"
 msgstr ""
 
